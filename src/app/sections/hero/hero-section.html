@@ -1,0 +1,27 @@
+@if (profile(); as p) {
+  <div class="hero-inner">
+    <div class="hero-badge">{{ p.availability }}</div>
+    <h1 class="hero-name">
+      {{ p.firstName }}<br /><span class="gradient-text">{{ p.lastName }}</span>
+    </h1>
+    <p class="hero-title">
+      {{ p.headline }} · <span>{{ p.highlight }}</span> · {{ p.experienceYears }}
+    </p>
+    <p class="hero-location">📍 {{ p.location }}</p>
+    <p class="hero-description">{{ p.summary }}</p>
+    <div class="hero-ctas">
+      <a href="#experience" class="btn-primary">Ver experiencia →</a>
+      <a href="#contact" class="btn-secondary">Contacto</a>
+    </div>
+    <div class="hero-stats">
+      @for (stat of p.stats; track stat.label) {
+        <div>
+          <div class="stat-number">{{ stat.value }}</div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      }
+    </div>
+  </div>
+
+  <app-code-card class="code-card" />
+}

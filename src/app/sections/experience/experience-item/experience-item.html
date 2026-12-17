@@ -1,0 +1,28 @@
+@let job = experience();
+<article>
+  <header class="meta">
+    <h3 class="company">{{ job.company }}</h3>
+    <span class="date">{{ job.start | yearMonth }} – {{ job.end | yearMonth }}</span>
+    @if (job.clients.length) {
+      <span class="clients">
+        {{ job.clients.length > 1 ? 'Clientes' : 'Cliente' }}: {{ job.clients.join(', ') }}
+      </span>
+    }
+    <span class="badge">{{ job.start | duration: job.end }}</span>
+  </header>
+
+  <div class="role">{{ job.role }}</div>
+  <div class="location">{{ job.location }}</div>
+
+  <ul class="highlights">
+    @for (highlight of job.highlights; track $index) {
+      <li>{{ highlight }}</li>
+    }
+  </ul>
+
+  <div class="skills">
+    @for (skill of job.skills; track skill) {
+      <span class="skill">{{ skill }}</span>
+    }
+  </div>
+</article>

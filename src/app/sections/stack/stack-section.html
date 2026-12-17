@@ -1,0 +1,12 @@
+<div class="container">
+  <app-section-header label="Tecnologías" title="Stack técnico" />
+  <div class="stack-grid">
+    @for (item of stack(); track item.name; let i = $index) {
+      <div class="stack-card" [appReveal]="i">
+        <span class="stack-icon" aria-hidden="true">{{ item.icon }}</span>
+        <span class="stack-name">{{ item.name }}</span>
+        <span class="stack-exp">desde {{ item.since }}</span>
+      </div>
+    }
+  </div>
+</div>

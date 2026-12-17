@@ -1,3 +1,65 @@
+<app-scroll-progress />
+<app-cursor-glow />
+<app-navbar />
+
 <main>
-  <h1>Matias Godoy</h1>
+  <section id="hero" appTrackSection>
+    <app-hero-section />
+  </section>
+
+  <!--
+    Cada sección se descarga y se pinta recién cuando llega a la pantalla.
+    El <section> con su id queda siempre presente para que el menú pueda saltar a él.
+  -->
+  <section id="about" appTrackSection>
+    @defer (on viewport; prefetch on idle) {
+      <app-about-section />
+    } @placeholder {
+      <div class="section-placeholder"></div>
+    } @loading (after 100ms; minimum 300ms) {
+      <div class="section-loading">Cargando</div>
+    }
+  </section>
+
+  <section id="experience" appTrackSection>
+    @defer (on viewport; prefetch on idle) {
+      <app-experience-section />
+    } @placeholder {
+      <div class="section-placeholder"></div>
+    } @loading (after 100ms; minimum 300ms) {
+      <div class="section-loading">Cargando</div>
+    }
+  </section>
+
+  <section id="stack" appTrackSection>
+    @defer (on viewport; prefetch on idle) {
+      <app-stack-section />
+    } @placeholder {
+      <div class="section-placeholder"></div>
+    } @loading (after 100ms; minimum 300ms) {
+      <div class="section-loading">Cargando</div>
+    }
+  </section>
+
+  <section id="education" appTrackSection>
+    @defer (on viewport; prefetch on idle) {
+      <app-education-section />
+    } @placeholder {
+      <div class="section-placeholder"></div>
+    } @loading (after 100ms; minimum 300ms) {
+      <div class="section-loading">Cargando</div>
+    }
+  </section>
+
+  <section id="contact" appTrackSection>
+    @defer (on viewport; prefetch on idle) {
+      <app-contact-section />
+    } @placeholder {
+      <div class="section-placeholder"></div>
+    } @loading (after 100ms; minimum 300ms) {
+      <div class="section-loading">Cargando</div>
+    }
+  </section>
 </main>
+
+<app-site-footer />

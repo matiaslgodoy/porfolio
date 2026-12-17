@@ -1,0 +1,21 @@
+<div class="container">
+  <div class="contact-inner">
+    <app-section-header label="Contacto" title="¿Hablamos?" [centered]="true" />
+    @if (profile(); as p) {
+      <p>{{ p.contact.message }}</p>
+      <div class="contact-links">
+        @for (link of p.contact.links; track link.kind) {
+          <a
+            class="contact-link"
+            [href]="link.url"
+            [attr.target]="link.kind === 'email' ? null : '_blank'"
+            [attr.rel]="link.kind === 'email' ? null : 'noopener noreferrer'"
+          >
+            <app-contact-icon [kind]="link.kind" />
+            {{ link.label }}
+          </a>
+        }
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,32 @@
+<nav aria-label="Navegación principal">
+  <a class="nav-logo" href="#hero">MG.dev</a>
+
+  <ul class="nav-links">
+    @for (link of links; track link.id) {
+      <li>
+        <a [href]="'#' + link.id" [class.active]="activeId() === link.id">{{ link.label }}</a>
+      </li>
+    }
+  </ul>
+
+  <div class="nav-actions">
+    <app-theme-toggle />
+    <button
+      type="button"
+      class="hamburger"
+      [class.open]="menuOpen()"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="mobile-menu"
+      aria-label="Abrir menú"
+      (click)="toggleMenu()"
+    >
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-menu" class="mobile-menu" [class.open]="menuOpen()">
+  @for (link of links; track link.id) {
+    <a [href]="'#' + link.id" (click)="closeMenu()">{{ link.label }}</a>
+  }
+</div>

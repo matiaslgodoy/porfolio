@@ -1,0 +1,22 @@
+<div class="container">
+  <app-section-header label="Formación" [title]="'Educación\ny cursos'" />
+  <div class="education-grid">
+    @for (item of education(); track item.title) {
+      <article class="edu-card">
+        <h3 class="edu-degree">{{ item.title }}</h3>
+        <div class="edu-school">{{ item.institution }}</div>
+        <div class="edu-years">
+          {{ item.period }}
+          @if (item.note) {
+            <span class="edu-note">· {{ item.note }}</span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="languages">
+    <app-section-header label="Idiomas" />
+    <app-language-list [languages]="languages()" />
+  </div>
+</div>

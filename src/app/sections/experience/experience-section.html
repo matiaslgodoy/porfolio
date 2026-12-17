@@ -1,0 +1,22 @@
+<div class="container">
+  <app-section-header label="Trayectoria" [title]="'Experiencia\nprofesional'" />
+
+  <div class="timeline">
+    @for (experience of feed.items(); track experience.id; let i = $index) {
+      <app-experience-item [experience]="experience" [appReveal]="i" />
+    }
+  </div>
+
+  @if (feed.hasMore()) {
+    <div
+      class="feed-sentinel"
+      (appInfiniteScroll)="feed.loadNext()"
+      [infiniteScrollDisabled]="feed.loading()"
+      aria-live="polite"
+    >
+      @if (feed.loading()) {
+        <span class="loader">Cargando experiencia…</span>
+      }
+    </div>
+  }
+</div>

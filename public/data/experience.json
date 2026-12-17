@@ -1,0 +1,112 @@
+[
+  {
+    "id": "entelgy",
+    "company": "Entelgy",
+    "role": "Tech Lead Frontend (Angular)",
+    "start": "2022-12",
+    "end": "2026-04",
+    "location": "Madrid, España · Híbrido",
+    "clients": [],
+    "highlights": [
+      "Lideré el equipo de desarrollo frontend: planificación de sprints en Jira, organización del trabajo en Miro y documentación en Confluence.",
+      "Planifiqué y ejecuté la migración completa de una plataforma de gestión de lectura y publicación de Angular 8 a Angular 16.",
+      "Trabajé con el equipo UX/UI del cliente con revisiones semanales y prototipos en Figma y Miro. Diseño responsive para tres resoluciones y navegación completa por teclado según estándares de accesibilidad.",
+      "Desarrollé una herramienta de testeo visual que compara capturas para detectar cambios de estilo entre versiones.",
+      "Validé el modo offline y las notificaciones push (Firebase y Service Workers) y analicé métricas con Azure Insights para priorizar las funcionalidades de mayor impacto.",
+      "Creé y gestioné pipelines de CI/CD y releases en Azure DevOps, con despliegues automatizados en varios entornos y países."
+    ],
+    "skills": ["Angular 16", "TypeScript", "RxJS", "Accesibilidad", "Firebase", "Azure DevOps", "Jira", "Confluence", "Figma"]
+  },
+  {
+    "id": "experis",
+    "company": "Experis España",
+    "role": "Full-Stack Developer (Angular & .NET)",
+    "start": "2022-06",
+    "end": "2022-09",
+    "location": "Madrid, España · En remoto",
+    "clients": [],
+    "highlights": [
+      "Desarrollo full-stack de una plataforma de gestión inmobiliaria: Web API en .NET Core 5.0 con TDD y arquitectura CQRS, Entity Framework y MySQL.",
+      "Migración de componentes a Angular Material y mantenimiento de la interfaz en Angular 13.",
+      "Administración de máquinas virtuales en Microsoft Azure, despliegues en Azure App Services y control de versiones con Azure DevOps y GitHub."
+    ],
+    "skills": [".NET Core", "CQRS", "TDD", "MySQL", "Angular Material", "Azure"]
+  },
+  {
+    "id": "freshtrategy",
+    "company": "Freshtrategy",
+    "role": "Full-Stack Developer (Angular & .NET)",
+    "start": "2021-11",
+    "end": "2022-06",
+    "location": "Málaga, España · Híbrido",
+    "clients": [],
+    "highlights": [
+      "Mantenimiento y evolución de un sistema de gestión documental para el sector agrícola, en frontend y backend con Angular 13 y .NET.",
+      "Gestión de una Web API en .NET Core 5.0 con Entity Framework e integración con SQL Server.",
+      "Migré y refactoricé la interfaz completa de Angular 9 a Angular 13 con foco en un código escalable.",
+      "Monitorización de errores y rendimiento con Azure Insights. Repositorios en Azure DevOps y GitHub."
+    ],
+    "skills": ["Angular 13", ".NET Core", "Entity Framework", "SQL Server", "Azure DevOps"]
+  },
+  {
+    "id": "globant-angular",
+    "company": "Globant",
+    "role": "Angular Developer",
+    "start": "2020-02",
+    "end": "2021-07",
+    "location": "Córdoba, Argentina · Híbrido",
+    "clients": ["Ernst & Young", "Great Minds"],
+    "highlights": [
+      "Ernst & Young: sistema de gestión de transacciones con visualización de datos en múltiples tablas, con Angular 8 y Angular Material.",
+      "Great Minds: aula online para profesores y estudiantes, con componentes en Angular 8 y servicios en Node.js para consumir APIs.",
+      "Desarrollo iterativo de funcionalidades clave con GitHub."
+    ],
+    "skills": ["Angular 8", "Angular Material", "TypeScript", "Node.js"]
+  },
+  {
+    "id": "darwoft",
+    "company": "Darwoft",
+    "role": "Full-Stack Developer (Angular & .NET)",
+    "start": "2018-09",
+    "end": "2020-02",
+    "location": "Córdoba, Argentina · Presencial",
+    "clients": ["McAfee", "Enlace TV"],
+    "highlights": [
+      "McAfee: participé en la migración de AngularJS a Angular 6 y mejoré la visualización de estadísticas con tablas y gráficos.",
+      "McAfee: 95 % de cobertura con tests unitarios en Jasmine y pruebas funcionales automatizadas con Python y Selenium.",
+      "Enlace TV: plataforma de streaming de vídeo con red social integrada, con .NET Core 2.0 (MVC), Entity Framework, SQL Server, Angular 6 y Bootstrap."
+    ],
+    "skills": ["Angular 6", "AngularJS", "Jasmine", "Selenium", ".NET Core", "SQL Server"]
+  },
+  {
+    "id": "geminus",
+    "company": "Geminus-Qhom",
+    "role": "Full-Stack Developer (Angular & .NET)",
+    "start": "2017-05",
+    "end": "2018-09",
+    "location": "Córdoba, Argentina · Presencial",
+    "clients": ["Quantum America"],
+    "highlights": [
+      "Aplicación que procesa cálculos matemáticos complejos de centrales eléctricas y los presenta en gráficos interactivos.",
+      "Implementación full-stack en .NET Core 2.0 (MVC) con NHibernate y MySQL. Capa web con Angular, JavaScript, AdminLTE y NVD3.",
+      "Integración con la API de Google Maps para geolocalizar las centrales. Control de versiones con TortoiseSVN e integración continua con Jenkins."
+    ],
+    "skills": ["Angular", ".NET Core", "NHibernate", "MySQL", "Jenkins"]
+  },
+  {
+    "id": "globant-dotnet",
+    "company": "Globant",
+    "role": ".NET Developer",
+    "start": "2013-08",
+    "end": "2017-04",
+    "location": "Córdoba, Argentina · Presencial",
+    "clients": ["Deloitte", "Bally", "Teletech", "HUB International"],
+    "highlights": [
+      "Deloitte: gestor de archivos con lógica en procedimientos almacenados de SQL Server 2012 y MongoDB para búsquedas específicas. Calidad con Sonar, TFS y Jenkins.",
+      "Bally: gestión de transacciones de compra en casinos integrando Web APIs con servicios externos HTNG. Revisiones de código con Crucible.",
+      "Teletech: asistente de instalación que valida los requisitos mínimos del sistema, con backend en .NET e interfaz en WinForms.",
+      "HUB International: aplicaciones de pólizas de seguros con el framework DuckCreek y automatización de documentos PDF y envíos por correo y SMS."
+    ],
+    "skills": ["C#", ".NET", "SQL Server", "MongoDB", "Web API", "WinForms"]
+  }
+]

@@ -1,0 +1,15 @@
+<pre><code><span class="comment">// matias-godoy.ts</span>
+
+<span class="keyword">&#64;Component</span>({{ '{' }}
+  selector: <span class="string">'mg-portfolio'</span>,
+  changeDetection: <span class="class">OnPush</span>,
+{{ '}' }})
+<span class="keyword">export class</span> <span class="class">MatiasGodoy</span> {{ '{' }}
+  <span class="prop">role</span> = <span class="string">'Frontend Tech Lead'</span>;
+  <span class="prop">exp</span> = <span class="string">'10+ years'</span>;
+  <span class="prop">stack</span> = [
+@for (item of stack; track item) {    <span class="string">'{{ item }}'</span>,
+}  ];
+
+  <span class="prop">available</span> = <span class="keyword">signal</span>(<span class="keyword">true</span>); <span class="comment">// ✓</span>
+{{ '}' }}</code></pre>

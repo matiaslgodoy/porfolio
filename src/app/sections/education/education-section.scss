@@ -1,0 +1,71 @@
+:host {
+  display: block;
+  padding: 8rem 0;
+  background: var(--bg-2);
+  transition: background var(--transition);
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.edu-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient);
+  }
+
+  &:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+  }
+}
+
+.edu-degree {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.edu-school {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.edu-years {
+  font-size: 0.7rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+}
+
+.edu-note {
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.languages {
+  margin-top: 4rem;
+
+  app-section-header {
+    margin-bottom: 1.5rem;
+  }
+}

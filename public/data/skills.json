@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Frontend — Especialización",
+    "skills": [
+      { "name": "Angular 17+", "featured": true },
+      { "name": "Signals & Standalone", "featured": true },
+      { "name": "TypeScript", "featured": true },
+      { "name": "RxJS", "featured": true },
+      { "name": "Angular Material" },
+      { "name": "PWA / Service Workers" },
+      { "name": "Firebase" },
+      { "name": "HTML5 / CSS3" },
+      { "name": "Bootstrap" },
+      { "name": "Accesibilidad (WAI-ARIA)" }
+    ]
+  },
+  {
+    "label": "Backend & datos",
+    "skills": [
+      { "name": "C#", "featured": true },
+      { "name": ".NET Core", "featured": true },
+      { "name": "ASP.NET Web API" },
+      { "name": "Entity Framework" },
+      { "name": "Node.js" },
+      { "name": "SQL Server" },
+      { "name": "MySQL" },
+      { "name": "MongoDB" }
+    ]
+  },
+  {
+    "label": "Calidad, DevOps & herramientas",
+    "skills": [
+      { "name": "Azure DevOps", "featured": true },
+      { "name": "CI/CD" },
+      { "name": "Git / GitHub" },
+      { "name": "Jira" },
+      { "name": "Confluence" },
+      { "name": "Figma" },
+      { "name": "Postman" },
+      { "name": "Jasmine / Unit Test" },
+      { "name": "Selenium" },
+      { "name": "TDD" },
+      { "name": "CQRS" }
+    ]
+  }
+]

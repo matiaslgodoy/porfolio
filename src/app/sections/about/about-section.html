@@ -1,0 +1,18 @@
+<div class="container">
+  @if (profile(); as p) {
+    <app-section-header label="Sobre mí" [title]="p.about.title" />
+    <div class="about-grid">
+      <div class="about-text">
+        @for (paragraph of p.about.paragraphs; track $index) {
+          <p [innerHTML]="paragraph"></p>
+        }
+        <div class="interests">
+          @for (interest of p.about.interests; track interest) {
+            <span class="chip pill">{{ interest }}</span>
+          }
+        </div>
+      </div>
+      <app-skills-panel [categories]="skills()" />
+    </div>
+  }
+</div>

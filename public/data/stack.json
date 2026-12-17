@@ -1,0 +1,18 @@
+[
+  { "name": "Angular", "icon": "🅰️", "since": 2017 },
+  { "name": "TypeScript", "icon": "🔷", "since": 2017 },
+  { "name": "RxJS", "icon": "🔁", "since": 2017 },
+  { "name": "Angular Material", "icon": "🎨", "since": 2020 },
+  { "name": "PWA / Service Workers", "icon": "📱", "since": 2022 },
+  { "name": "Firebase", "icon": "🔥", "since": 2022 },
+  { "name": "C# / .NET", "icon": "⚙️", "since": 2013 },
+  { "name": "ASP.NET Web API", "icon": "📡", "since": 2013 },
+  { "name": "Entity Framework", "icon": "📦", "since": 2018 },
+  { "name": "SQL Server", "icon": "🗄️", "since": 2013 },
+  { "name": "MySQL", "icon": "🐬", "since": 2017 },
+  { "name": "MongoDB", "icon": "🍃", "since": 2013 },
+  { "name": "Node.js", "icon": "🟢", "since": 2020 },
+  { "name": "Azure DevOps", "icon": "☁️", "since": 2021 },
+  { "name": "Jasmine / Unit Test", "icon": "🧪", "since": 2018 },
+  { "name": "Accesibilidad", "icon": "♿", "since": 2022 }
+]

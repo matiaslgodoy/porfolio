@@ -1,11 +1,32 @@
-import { Component, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { CursorGlow } from './layout/cursor-glow/cursor-glow';
+import { Navbar } from './layout/navbar/navbar';
+import { ScrollProgress } from './layout/scroll-progress/scroll-progress';
+import { SiteFooter } from './layout/site-footer/site-footer';
+import { AboutSection } from './sections/about/about-section';
+import { ContactSection } from './sections/contact/contact-section';
+import { EducationSection } from './sections/education/education-section';
+import { ExperienceSection } from './sections/experience/experience-section';
+import { HeroSection } from './sections/hero/hero-section';
+import { StackSection } from './sections/stack/stack-section';
+import { TrackSectionDirective } from './shared/directives/track-section.directive';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  imports: [
+    ScrollProgress,
+    CursorGlow,
+    Navbar,
+    SiteFooter,
+    TrackSectionDirective,
+    HeroSection,
+    AboutSection,
+    ExperienceSection,
+    StackSection,
+    EducationSection,
+    ContactSection,
+  ],
   templateUrl: './app.html',
-  styleUrl: './app.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class App {
-  protected readonly title = signal('porfolio');
-}
+export class App {}
