@@ -1,11 +1,13 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 import { NAV_LINKS } from '../../core/navigation/nav-links';
 import { ActiveSectionService } from '../../core/services/active-section.service';
+import { LanguageSelector } from '../language-selector/language-selector';
 import { ThemeToggle } from '../theme-toggle/theme-toggle';
 
 @Component({
   selector: 'app-navbar',
-  imports: [ThemeToggle],
+  imports: [TranslocoPipe, LanguageSelector, ThemeToggle],
   templateUrl: './navbar.html',
   styleUrl: './navbar.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

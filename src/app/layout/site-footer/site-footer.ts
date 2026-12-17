@@ -1,11 +1,13 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-site-footer',
+  imports: [TranslocoPipe],
   template: `
     <footer>
-      © {{ year }} Matias Luis Godoy Kosinski · Construido con
-      <span class="heart">❤</span> y mucho Angular
+      © {{ year }} Matias Luis Godoy Kosinski · {{ 'footer.builtWith' | transloco }}
+      <span class="heart">❤</span> {{ 'footer.andAngular' | transloco }}
     </footer>
   `,
   styles: `

@@ -50,7 +50,10 @@ export class FakePortfolioRepository extends PortfolioRepository {
     return of([]);
   }
   getExperience(offset: number, limit: number): Observable<Page<Experience>> {
-    return of({ items: this.experience.slice(offset, offset + limit), total: this.experience.length });
+    return of({
+      items: this.experience.slice(offset, offset + limit),
+      total: this.experience.length,
+    });
   }
   getStack(): Observable<readonly StackItem[]> {
     return of([]);

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Matias Godoy — Frontend Tech Lead"
+  },
+  "nav": {
+    "hero": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "stack": "Stack",
+    "education": "Education",
+    "contact": "Contact",
+    "main": "Main navigation",
+    "openMenu": "Open menu"
+  },
+  "theme": {
+    "toggle": "Switch between light and dark theme"
+  },
+  "language": {
+    "select": "Change language"
+  },
+  "common": {
+    "loading": "Loading"
+  },
+  "hero": {
+    "ctaExperience": "See experience →",
+    "ctaContact": "Contact"
+  },
+  "about": {
+    "label": "About me"
+  },
+  "experience": {
+    "label": "Career",
+    "title": "Professional\nexperience",
+    "loading": "Loading experience…",
+    "client": "Client",
+    "clients": "Clients"
+  },
+  "stack": {
+    "label": "Technologies",
+    "title": "Tech stack",
+    "since": "since {{ year }}"
+  },
+  "education": {
+    "label": "Education",
+    "title": "Education\n& courses",
+    "languages": "Languages"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk"
+  },
+  "footer": {
+    "builtWith": "Built with",
+    "andAngular": "and lots of Angular"
+  }
+}

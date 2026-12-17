@@ -1,0 +1,45 @@
+<button
+  type="button"
+  class="trigger"
+  aria-haspopup="true"
+  aria-controls="language-menu"
+  [attr.aria-expanded]="open()"
+  [attr.aria-label]="'language.select' | transloco"
+  (click)="toggle()"
+>
+  <svg
+    width="14"
+    height="14"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    aria-hidden="true"
+  >
+    <circle cx="12" cy="12" r="10" />
+    <path
+      d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+    />
+  </svg>
+  <span>{{ current().short }}</span>
+  <span class="chevron" [class.up]="open()" aria-hidden="true">▾</span>
+</button>
+
+@if (open()) {
+  <ul id="language-menu" class="menu">
+    @for (lang of languages; track lang.id) {
+      <li>
+        <button
+          type="button"
+          class="option"
+          [class.active]="lang.id === current().id"
+          [attr.aria-current]="lang.id === current().id ? 'true' : null"
+          [attr.lang]="lang.id"
+          (click)="select(lang.id)"
+        >
+          {{ lang.label }}
+        </button>
+      </li>
+    }
+  </ul>
+}

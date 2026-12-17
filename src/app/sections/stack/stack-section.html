@@ -1,11 +1,11 @@
 <div class="container">
-  <app-section-header label="Tecnologías" title="Stack técnico" />
+  <app-section-header [label]="'stack.label' | transloco" [title]="'stack.title' | transloco" />
   <div class="stack-grid">
     @for (item of stack(); track item.name; let i = $index) {
       <div class="stack-card" [appReveal]="i">
         <span class="stack-icon" aria-hidden="true">{{ item.icon }}</span>
         <span class="stack-name">{{ item.name }}</span>
-        <span class="stack-exp">desde {{ item.since }}</span>
+        <span class="stack-exp">{{ 'stack.since' | transloco: { year: item.since } }}</span>
       </div>
     }
   </div>

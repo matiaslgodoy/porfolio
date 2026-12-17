@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 import { CursorGlow } from './layout/cursor-glow/cursor-glow';
 import { Navbar } from './layout/navbar/navbar';
 import { ScrollProgress } from './layout/scroll-progress/scroll-progress';
@@ -14,6 +15,7 @@ import { TrackSectionDirective } from './shared/directives/track-section.directi
 @Component({
   selector: 'app-root',
   imports: [
+    TranslocoPipe,
     ScrollProgress,
     CursorGlow,
     Navbar,

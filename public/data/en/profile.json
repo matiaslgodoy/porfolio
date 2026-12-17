@@ -1,0 +1,33 @@
+{
+  "firstName": "Matias",
+  "lastName": "Godoy",
+  "fullName": "Matias Luis Godoy Kosinski",
+  "headline": "Frontend Tech Lead · Senior Angular Developer",
+  "highlight": "Angular & .NET",
+  "experienceYears": "10+ years of experience",
+  "location": "Málaga · Remote / Hybrid",
+  "availability": "Open to new opportunities",
+  "summary": "Over 10 years building web applications with Angular and .NET. I lead frontend teams on demanding projects: large migrations, multi-country deployments and products that are accessible to everyone.",
+  "stats": [
+    { "value": "10+", "label": "Years of experience" },
+    { "value": "12+", "label": "Projects delivered" },
+    { "value": "8+", "label": "International clients" }
+  ],
+  "about": {
+    "title": "Developer,\nmusician and runner",
+    "paragraphs": [
+      "I studied <strong>Information Systems Engineering</strong> at the National Technological University (UTN FRRe) and I have spent <strong>over 10 years</strong> at companies such as Globant, Entelgy, Experis and Darwoft.",
+      "I specialize in the <strong>Angular ecosystem</strong>. I led the frontend team at Entelgy and the migration of a platform from Angular 8 to Angular 16, and I have worked for clients such as <strong>Ernst & Young, Deloitte and McAfee</strong>. I care about quality: testing, accessibility (WAI-ARIA) and close collaboration with UX/UI.",
+      "On the backend I have solid experience with <strong>C#, .NET Core, Entity Framework and SQL Server</strong>, and I build CI/CD pipelines with <strong>Azure DevOps</strong>, which lets me understand solutions end to end."
+    ],
+    "interests": ["🏃 Runner 10K · 21K · 42K", "🎹 Piano", "🎸 Guitar", "🎵 Ukulele", "🎮 Game Dev", "🔐 Escape Rooms"]
+  },
+  "contact": {
+    "message": "I'm looking for a Frontend Tech Lead or Senior Angular Developer role, remote or hybrid from Málaga. I'm also open to freelance projects and collaborations.",
+    "links": [
+      { "kind": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/matiasgodoykosinski/" },
+      { "kind": "email", "label": "Email", "url": "mailto:matiaslgodoy@gmail.com" },
+      { "kind": "github", "label": "GitHub", "url": "https://github.com/matiaslgodoy" }
+    ]
+  }
+}

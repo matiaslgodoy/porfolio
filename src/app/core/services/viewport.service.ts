@@ -7,7 +7,10 @@ import { Observable } from 'rxjs';
  */
 @Injectable({ providedIn: 'root' })
 export class ViewportService {
-  observe(element: Element, options?: IntersectionObserverInit): Observable<IntersectionObserverEntry> {
+  observe(
+    element: Element,
+    options?: IntersectionObserverInit,
+  ): Observable<IntersectionObserverEntry> {
     return new Observable((subscriber) => {
       if (typeof IntersectionObserver === 'undefined') {
         // Entornos sin soporte (tests, navegadores antiguos): se considera visible.

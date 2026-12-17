@@ -1,5 +1,8 @@
 <div class="container">
-  <app-section-header label="Trayectoria" [title]="'Experiencia\nprofesional'" />
+  <app-section-header
+    [label]="'experience.label' | transloco"
+    [title]="'experience.title' | transloco"
+  />
 
   <div class="timeline">
     @for (experience of feed.items(); track experience.id; let i = $index) {
@@ -15,7 +18,7 @@
       aria-live="polite"
     >
       @if (feed.loading()) {
-        <span class="loader">Cargando experiencia…</span>
+        <span class="loader">{{ 'experience.loading' | transloco }}</span>
       }
     </div>
   }

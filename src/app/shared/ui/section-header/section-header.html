@@ -2,7 +2,10 @@
 @if (title()) {
   <h2 class="section-title">
     @for (line of titleLines(); track $index; let last = $last) {
-      {{ line }}@if (!last) {<br />}
+      {{ line }}
+      @if (!last) {
+        <br />
+      }
     }
   </h2>
 }

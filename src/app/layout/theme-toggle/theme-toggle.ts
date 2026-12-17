@@ -1,8 +1,10 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 import { ThemeService } from '../../core/services/theme.service';
 
 @Component({
   selector: 'app-theme-toggle',
+  imports: [TranslocoPipe],
   template: `
     <span class="icon" aria-hidden="true">🌙</span>
     <button
@@ -10,7 +12,7 @@ import { ThemeService } from '../../core/services/theme.service';
       class="toggle-btn"
       [class.light]="theme.isLight()"
       [attr.aria-pressed]="theme.isLight()"
-      aria-label="Cambiar entre tema claro y oscuro"
+      [attr.aria-label]="'theme.toggle' | transloco"
       (click)="theme.toggle()"
     ></button>
     <span class="icon" aria-hidden="true">☀️</span>
@@ -24,6 +26,11 @@ import { ThemeService } from '../../core/services/theme.service';
     .icon {
       font-size: 0.85rem;
       user-select: none;
+    }
+    @media (max-width: 420px) {
+      .icon {
+        display: none;
+      }
     }
     .toggle-btn {
       width: 44px;

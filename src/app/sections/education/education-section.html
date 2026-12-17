@@ -1,5 +1,8 @@
 <div class="container">
-  <app-section-header label="Formación" [title]="'Educación\ny cursos'" />
+  <app-section-header
+    [label]="'education.label' | transloco"
+    [title]="'education.title' | transloco"
+  />
   <div class="education-grid">
     @for (item of education(); track item.title) {
       <article class="edu-card">
@@ -16,7 +19,7 @@
   </div>
 
   <div class="languages">
-    <app-section-header label="Idiomas" />
+    <app-section-header [label]="'education.languages' | transloco" />
     <app-language-list [languages]="languages()" />
   </div>
 </div>

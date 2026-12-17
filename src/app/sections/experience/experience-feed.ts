@@ -1,43 +1,38 @@
-import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { finalize } from 'rxjs';
+import { Injectable, computed, inject, signal } from '@angular/core';
+import { toObservable, toSignal } from '@angular/core/rxjs-interop';
+import { switchMap } from 'rxjs';
 import { PortfolioRepository } from '../../core/data/portfolio-repository';
-import { Experience } from '../../core/models/portfolio.models';
 
 export const EXPERIENCE_PAGE_SIZE = 3;
 
 /**
- * Estado paginado de la experiencia: pide al repositorio el siguiente bloque
- * y lo acumula. El componente solo lo muestra y avisa cuándo cargar más.
+ * Estado paginado de la experiencia. Guarda cuántos puestos hay que mostrar y
+ * le pide al repositorio esa cantidad. Como el repositorio vuelve a emitir al
+ * cambiar de idioma, los puestos ya cargados se reemplazan por su traducción
+ * sin perder la posición del scroll.
  */
 @Injectable()
 export class ExperienceFeed {
   private readonly repository = inject(PortfolioRepository);
-  private readonly destroyRef = inject(DestroyRef);
 
-  private readonly total = signal<number | null>(null);
+  private readonly limit = signal(EXPERIENCE_PAGE_SIZE);
+  private readonly page = toSignal(
+    toObservable(this.limit).pipe(switchMap((limit) => this.repository.getExperience(0, limit))),
+  );
 
-  readonly items = signal<readonly Experience[]>([]);
-  readonly loading = signal(false);
+  readonly items = computed(() => this.page()?.items ?? []);
   readonly hasMore = computed(() => {
-    const total = this.total();
-    return total === null || this.items().length < total;
+    const page = this.page();
+    return !page || page.items.length < page.total;
+  });
+  readonly loading = computed(() => {
+    const page = this.page();
+    return !page || page.items.length < Math.min(this.limit(), page.total);
   });
 
   loadNext(): void {
-    if (this.loading() || !this.hasMore()) {
-      return;
+    if (!this.loading() && this.hasMore()) {
+      this.limit.update((limit) => limit + EXPERIENCE_PAGE_SIZE);
     }
-    this.loading.set(true);
-    this.repository
-      .getExperience(this.items().length, EXPERIENCE_PAGE_SIZE)
-      .pipe(
-        finalize(() => this.loading.set(false)),
-        takeUntilDestroyed(this.destroyRef),
-      )
-      .subscribe((page) => {
-        this.items.update((current) => [...current, ...page.items]);
-        this.total.set(page.total);
-      });
   }
 }

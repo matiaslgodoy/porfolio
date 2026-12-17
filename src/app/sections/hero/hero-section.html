@@ -10,8 +10,8 @@
     <p class="hero-location">📍 {{ p.location }}</p>
     <p class="hero-description">{{ p.summary }}</p>
     <div class="hero-ctas">
-      <a href="#experience" class="btn-primary">Ver experiencia →</a>
-      <a href="#contact" class="btn-secondary">Contacto</a>
+      <a href="#experience" class="btn-primary">{{ 'hero.ctaExperience' | transloco }}</a>
+      <a href="#contact" class="btn-secondary">{{ 'hero.ctaContact' | transloco }}</a>
     </div>
     <div class="hero-stats">
       @for (stat of p.stats; track stat.label) {

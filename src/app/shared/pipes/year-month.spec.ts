@@ -18,4 +18,11 @@ describe('year-month utils', () => {
     expect(formatDuration(1)).toBe('1 mes');
     expect(formatDuration(18)).toBe('1 año 6 meses');
   });
+
+  it('formats dates and durations in English', () => {
+    expect(formatYearMonth('2022-12', 'en')).toBe('Dec 2022');
+    expect(formatYearMonth(null, 'en')).toBe('Present');
+    expect(formatDuration(41, 'en')).toBe('3 years 5 months');
+    expect(formatDuration(1, 'en')).toBe('1 month');
+  });
 });

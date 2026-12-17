@@ -1,6 +1,10 @@
 <div class="container">
   <div class="contact-inner">
-    <app-section-header label="Contacto" title="¿Hablamos?" [centered]="true" />
+    <app-section-header
+      [label]="'contact.label' | transloco"
+      [title]="'contact.title' | transloco"
+      [centered]="true"
+    />
     @if (profile(); as p) {
       <p>{{ p.contact.message }}</p>
       <div class="contact-links">

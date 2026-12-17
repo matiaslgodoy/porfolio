@@ -1,6 +1,6 @@
 <div class="container">
   @if (profile(); as p) {
-    <app-section-header label="Sobre mí" [title]="p.about.title" />
+    <app-section-header [label]="'about.label' | transloco" [title]="p.about.title" />
     <div class="about-grid">
       <div class="about-text">
         @for (paragraph of p.about.paragraphs; track $index) {
